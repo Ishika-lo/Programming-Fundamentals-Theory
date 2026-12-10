@@ -1,3 +1,7 @@
+/*
+ * Question 3
+ * 26K-2503
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
