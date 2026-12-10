@@ -1,3 +1,7 @@
+/*
+ * Question 4
+ * 26K-2503
+ */
 #include <stdio.h>
 int main(void){
     int n;
