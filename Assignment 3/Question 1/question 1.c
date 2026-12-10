@@ -1,3 +1,7 @@
+/*
+ * Question 1
+ * 26K-2503
+ */
 #include <stdio.h>
 #include <stdlib.h>
 int **makegrid(int n){
